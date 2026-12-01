@@ -1,26 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
-  <channel>
-    <title>Hushi</title>
-    <link>https://hushi.me/</link>
-    <description>Recent content on Hushi</description>
-    <generator>Hugo</generator>
-    <language>zh-cn</language>
-    <lastBuildDate>Tue, 17 Nov 2026 20:51:04 +0800</lastBuildDate>
-    <atom:link href="https://hushi.me/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>About</title>
-      <link>https://hushi.me/about/</link>
-      <pubDate>Tue, 17 Nov 2026 20:51:04 +0800</pubDate>
-      <guid>https://hushi.me/about/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Hello World</title>
-      <link>https://hushi.me/posts/hello-world/</link>
-      <pubDate>Mon, 16 Nov 2026 22:59:09 +0800</pubDate>
-      <guid>https://hushi.me/posts/hello-world/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;Hello, World!&lt;/strong&gt;&lt;/p&gt;</description>
-    </item>
-  </channel>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Hushi</title>
+		<link>https://hushi.me/</link>
+		<description>Recent content on Hushi</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<atom:link href="https://hushi.me/index.xml" rel="self" type="application/rss+xml" />
+	</channel>
 </rss>
